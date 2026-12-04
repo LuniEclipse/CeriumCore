@@ -1,6 +1,6 @@
 # 📜 Условия использования · Terms of Use
 
-**CeriumCore · Type version 1.12 "Nova"**
+**CeriumCore · Type version 1.13 "Star"**
 🇷🇺 [Русский](#-русский) · 🇬🇧 [English](#-english)
 
 ---
