@@ -1,0 +1,12 @@
+{
+  "latest": "1.14",
+  "codename": "Nebula",
+  "build": 11400,
+  "minimum_build": 11300,
+  "channel": "development",
+  "changelog": [
+    "Added Cerium Markup 0.1",
+    "Added UTF-8-safe gradient rendering",
+    "Improved pack description text rendering"
+  ]
+}
