@@ -6,8 +6,8 @@
 **Ядро для текстур-паков и Lua-плагинов в Blockman GO (5v5 Brawl)**
 **Texture pack & Lua plugin core for Blockman GO (5v5 Brawl)**
 
-[![Version](https://img.shields.io/badge/version-1.13%20Star-4DD8D8?style=flat-square)](https://vforge.pythonanywhere.com/pack/35)
-[![Build](https://img.shields.io/badge/build-11300-blue?style=flat-square)]()
+[![Version](https://img.shields.io/badge/version-1.14%20Nebula-4DD8D8?style=flat-square)](https://vforge.pythonanywhere.com/pack/35)
+[![Build](https://img.shields.io/badge/build-11400-blue?style=flat-square)]()
 [![Lang](https://img.shields.io/badge/lang-RU%20%7C%20EN-green?style=flat-square)]()
 [![Platform](https://img.shields.io/badge/platform-Android%20%7C%20Emulator-orange?style=flat-square)]()
 [![License](https://img.shields.io/badge/license-Custom%20Terms-red?style=flat-square)](TERMS.md)
@@ -27,7 +27,7 @@
 - 🎨 Менять текстуры игры в 1-м движке через удобное меню
 - 🧩 Подключать Lua-плагины (с собственным SDK)
 - 🔁 Держать **разные паки на 1-м и 2-м движке** одновременно
-- 💾 Сохранять **профили** «пак + набор плагинов»
+- 💾 Сохранять **профили** с настройками и выбранным паком
 - 🛠 Иметь под рукой инструменты: бэкап, сброс, дамп, диагностика, проверка ZIP
 - 🌐 Переключать **RU/EN**, выбирать из **5 тем**, настраивать масштаб и угол лаунчера
 - 📊 Смотреть **FPS-оверлей** прямо в игре
@@ -65,13 +65,14 @@
    .../g20368480/cerium-scripts/
    ```
    Внутри: `script.lua`, опционально `manifest.json`.
-3. В меню → вкладка **PLUGINS** → **Пуск**.
+3. В меню → вкладка **PLUGINS** → **RUN**.
 
-### Что нового в 1.13 «Star»?
+### Что нового в 1.14 «Nebula»?
 
-- RunCode
-- Plugin Creator
-- Рабочие иконки паков
+- Cerium Markup 0.1: цветной и градиентный текст в описаниях паков
+- Проверка обновлений прямо из меню CeriumCore
+- Улучшено отображение описаний паков
+- Упрощена система плагинов: запуск вручную через RUN, без старого переключателя ON/OFF
 
 Полный список: [`CHANGELOG.md`](CHANGELOG.md)
 
@@ -106,7 +107,7 @@
 - 🎨 Change game textures via a built-in menu
 - 🧩 Load Lua plugins (with its own SDK)
 - 🔁 Keep **different packs on engine 1 and engine 2** at the same time
-- 💾 Save **profiles** "pack + plugin set"
+- 💾 Save **profiles** with settings and the selected pack
 - 🛠 Use tools: backup, reset, dump, diagnostics, ZIP check
 - 🌐 Switch **RU/EN**, pick from **5 themes**, adjust scale and launcher corner
 - 📊 See an **FPS overlay** right in-game
@@ -144,13 +145,14 @@ Full guide: [`docs/INSTALL_EN.md`](docs/INSTALL_EN.md)
    .../g20368480/cerium-scripts/
    ```
    Must contain: `script.lua`, optional `manifest.json`.
-3. Menu → **PLUGINS** tab → **Run**.
+3. Menu → **PLUGINS** tab → **RUN**.
 
-### What's new in 1.13 "Star"?
+### What's new in 1.14 "Nebula"?
 
-- RunCode
-- Plugin Creator
-- Working pack icons
+- Cerium Markup 0.1: colored and gradient text in pack descriptions
+- Update checks directly from the CeriumCore menu
+- Improved pack description rendering
+- Simplified plugin system: run plugins manually with RUN, without the legacy ON/OFF toggle
 
 Full list: [`CHANGELOG.md`](CHANGELOG.md)
 
