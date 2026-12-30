@@ -1,7 +1,7 @@
 {
-  "latest": "1.15",
+  "latest": "1.14",
   "codename": "Nebula",
-  "build": 11401,
+  "build": 11400,
   "minimum_build": 11300,
   "channel": "development",
   "changelog": [
