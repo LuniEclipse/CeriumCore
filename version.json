@@ -3,10 +3,11 @@
   "codename": "Nebula",
   "build": 11400,
   "minimum_build": 11300,
-  "channel": "development",
+  "channel": "stable",
   "changelog": [
     "Added Cerium Markup 0.1",
     "Added UTF-8-safe gradient rendering",
-    "Improved pack description text rendering"
+    "Improved pack description text rendering",
+    "Removed legacy plugin activation toggle; plugins run manually"
   ]
 }
