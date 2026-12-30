@@ -1,6 +1,6 @@
 # 📜 Условия использования · Terms of Use
 
-**CeriumCore · Type version 1.13 "Star"**
+**CeriumCore · Current release: 1.14 "Nebula"**
 🇷🇺 [Русский](#-русский) · 🇬🇧 [English](#-english)
 
 ---
