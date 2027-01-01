@@ -1,187 +1,117 @@
-![logo](https://i.ibb.co/FL52490W/330-20261118105806.png)
+<!-- CeriumCore repository overview -->
+
 <div align="center">
 
-# × CeriumCore ×
+<img src="https://i.ibb.co/FL52490W/330-20261118105806.png" alt="CeriumCore logo" width="112">
 
-**Ядро для текстур-паков и Lua-плагинов в Blockman GO (5v5 Brawl)**
-**Texture pack & Lua plugin core for Blockman GO (5v5 Brawl)**
+# CeriumCore
 
-[![Version](https://img.shields.io/badge/version-1.14%20Nebula-4DD8D8?style=flat-square)](https://vforge.pythonanywhere.com/pack/35)
-[![Build](https://img.shields.io/badge/build-11400-blue?style=flat-square)]()
-[![Lang](https://img.shields.io/badge/lang-RU%20%7C%20EN-green?style=flat-square)]()
-[![Platform](https://img.shields.io/badge/platform-Android%20%7C%20Emulator-orange?style=flat-square)]()
-[![License](https://img.shields.io/badge/license-Custom%20Terms-red?style=flat-square)](TERMS.md)
+**A modular core for texture packs and Lua plugins in Blockman GO**
 
-[Скачать](https://vforge.pythonanywhere.com/pack/35) · [Условия](TERMS.md) · [Changelog](CHANGELOG.md) · [Telegram](https://t.me/korobkageri) · [YouTube](https://youtube.com/@missgeraa)
+A client-side toolkit for managing game textures, plugins, profiles and diagnostics in 5v5 Brawl.
+
+[![Version](https://img.shields.io/badge/version-1.14%20Nebula-79C99A?style=flat-square&logo=github)](https://vforge.pythonanywhere.com/pack/35)
+[![Build](https://img.shields.io/badge/build-11400-343B45?style=flat-square)]()
+[![Platform](https://img.shields.io/badge/platform-Android%20%7C%20Emulator-343B45?style=flat-square&logo=android)]()
+[![License](https://img.shields.io/badge/license-Custom%20Terms-343B45?style=flat-square)](TERMS.md)
+
+[Download](https://vforge.pythonanywhere.com/pack/35) · [Documentation](docs/) · [Changelog](CHANGELOG.md) · [Terms](TERMS.md)
 
 </div>
 
 ---
 
-## 🇷🇺 Русский
+## Overview
 
-### Что это?
+CeriumCore runs as a script inside the Blockman GO game package for **5v5 Brawl**. It provides a single in-game interface for texture packs, Lua plugins and utility features.
 
-**CeriumCore** — ядро (скрипт внутри `g20368480.zip`), которое запускается в **5v5 Brawl** и позволяет:
+### Features
 
-- 🎨 Менять текстуры игры в 1-м движке через удобное меню
-- 🧩 Подключать Lua-плагины (с собственным SDK)
-- 🔁 Держать **разные паки на 1-м и 2-м движке** одновременно
-- 💾 Сохранять **профили** с настройками и выбранным паком
-- 🛠 Иметь под рукой инструменты: бэкап, сброс, дамп, диагностика, проверка ZIP
-- 🌐 Переключать **RU/EN**, выбирать из **5 тем**, настраивать масштаб и угол лаунчера
-- 📊 Смотреть **FPS-оверлей** прямо в игре
+| Area | Capabilities |
+| --- | --- |
+| Texture packs | Manage and apply packs for Engine 1 and Engine 2 independently |
+| Lua plugins | Run plugins through the built-in plugin manager and SDK |
+| Profiles | Save settings and the selected texture pack |
+| Utilities | Backup, reset, dump, diagnostics and ZIP validation |
+| Interface | Russian and English languages, five themes, scaling and launcher position |
+| Overlay | In-game FPS display |
+| Markup | Colored and gradient text in texture-pack descriptions |
 
-> ⚠️ Ядро работает **только в 5v5 Brawl**. На других играх — не запустится (но код можно перенести вручную).
+> **Compatibility:** CeriumCore is designed for **5v5 Brawl**. It is not expected to run in other Blockman GO games without manual porting.
 
-### Быстрый старт
+## Installation
 
-1. Скачай архив: **[vforge.pythonanywhere.com/pack/35](https://vforge.pythonanywhere.com/pack/35)**
-2. Скопируй его по пути:
-   ```
+1. Download the CeriumCore archive from [VForge](https://vforge.pythonanywhere.com/pack/35).
+2. Copy it to the following directory:
+
+   ```text
    /storage/emulated/0/Android/data/com.sandboxol.blockymods/files/Download/SandboxOL/BlockManv2/map_temp/g20368480/
    ```
-3. Замени существующий `g20368480.zip` скачанным (кнопка «Перезаписать» / «Заменить»). Рекомендую **MT Manager**.
-4. Зайди в **5v5 Brawl** — в углу появится кнопка **CERIUM**.
 
-Подробная инструкция: [`docs/INSTALL_RU.md`](docs/INSTALL_RU.md)
+3. Replace the existing `g20368480.zip` with the downloaded archive. A file manager such as MT Manager can be used.
+4. Launch **5v5 Brawl**. The **CERIUM** launcher button should appear in-game.
 
-### Установка текстур-пака
+For the full walkthrough, see the [Russian installation guide](docs/INSTALL_RU.md) or [English installation guide](docs/INSTALL_EN.md).
 
-1. Скачай пак с VForge.
-2. Распакуй в:
-   ```
-   .../g20368480/cerium-texture/
-   ```
-   Внутри созданной папки должны быть: `texturepack.zip`, `manifest.json`, опционально `preview.png`.
-3. Зайди в 5v5 Brawl → **CERIUM** → вкладка **PACKS** → **APPLY**.
-4. Подожди 3–10 секунд, выйди и зайди в игру.
+## Managing content
 
-### Установка плагина
+### Texture packs
 
-1. Скачай плагин.
-2. Распакуй в:
-   ```
-   .../g20368480/cerium-scripts/
-   ```
-   Внутри: `script.lua`, опционально `manifest.json`.
-3. В меню → вкладка **PLUGINS** → **RUN**.
+1. Download a texture pack from VForge.
+2. Extract its files into `g20368480/cerium-texture/`.
+3. Make sure the folder contains `texturepack.zip` and `manifest.json`. A `preview.png` file is optional.
+4. In the game, open **CERIUM → PACKS → APPLY**.
+5. Wait for the pack to load, then leave and re-enter the game.
 
-### Что нового в 1.14 «Nebula»?
+### Lua plugins
 
-- Cerium Markup 0.1: цветной и градиентный текст в описаниях паков
-- Проверка обновлений прямо из меню CeriumCore
-- Улучшено отображение описаний паков
-- Упрощена система плагинов: запуск вручную через RUN, без старого переключателя ON/OFF
+1. Extract the plugin into `g20368480/cerium-scripts/`.
+2. Make sure the folder contains `script.lua`. A `manifest.json` file is optional.
+3. Open **CERIUM → PLUGINS** and select **RUN**.
 
-Полный список: [`CHANGELOG.md`](CHANGELOG.md)
+Plugins are started manually. The legacy ON/OFF activation toggle is not part of the current release.
 
-### FAQ
+## Nebula 1.14
 
-**Могут ли забанить?**
-В Blockman GO нет проверки клиентских текстур. Ядро не детектится. Риск — только если пак содержит любые читы/админ-панели. Не показывай ничего важным лицам БГ.
+The current release is **CeriumCore 1.14 Nebula**, build **11400**.
 
-**Почему не работают текстуры?**
-Проверь: правильный путь, имя `g20368480.zip` (без `(1)`, `qwe` и т.п.), `texturepack.zip` внутри папки, зашёл именно в **5v5 Brawl**.
+- Cerium Markup 0.1 for colored and gradient pack descriptions.
+- UTF-8-safe gradient rendering.
+- Update checks from the CeriumCore menu.
+- Improved pack description rendering.
+- Simplified plugin workflow with manual execution.
 
-**Работает на iOS?**
-Нет. Нет доступа к папке игры. Только Android и эмуляторы (BlueStacks, LDPlayer, NoxPlayer).
+See the [full changelog](CHANGELOG.md) for release history.
 
-**Вирусы есть?**
-В паках с VForge — нет, они проверяются. Но любой Lua-код потенциально может быть стиллером. Скачивай только с VForge.
+## FAQ
 
-Больше вопросов: [`docs/`](docs/) или пиши на `luniaryfoundstudio@gmail.com`.
+### Which platforms are supported?
 
-### Поддержать проект
+CeriumCore is intended for Android and Android emulators, including BlueStacks, LDPlayer and NoxPlayer. iOS is not supported because the required game files are not accessible in the same way.
 
-⭐ Поставь звезду репозиторию · 🔗 Поделись с друзьями · 🐞 Сообщай о багах · 💬 Поддержи авторов в комментариях на VForge
+### Texture packs are not being applied. What should I check?
 
----
+Verify the installation directory, confirm that the main archive is named `g20368480.zip`, check that the pack contains `texturepack.zip`, and make sure you are running **5v5 Brawl**.
 
-## 🇬🇧 English
+### Is third-party Lua code safe?
 
-### What is this?
+Lua plugins are executable code. Only install plugins from sources you trust and review their contents when possible. The availability of a plugin or pack on a hosting platform should not be treated as a guarantee of safety.
 
-**CeriumCore** is a core (a script inside `g20368480.zip`) that runs in **5v5 Brawl** and lets you:
+## Documentation and project links
 
-- 🎨 Change game textures via a built-in menu
-- 🧩 Load Lua plugins (with its own SDK)
-- 🔁 Keep **different packs on engine 1 and engine 2** at the same time
-- 💾 Save **profiles** with settings and the selected pack
-- 🛠 Use tools: backup, reset, dump, diagnostics, ZIP check
-- 🌐 Switch **RU/EN**, pick from **5 themes**, adjust scale and launcher corner
-- 📊 See an **FPS overlay** right in-game
+- [Documentation](docs/)
+- [Installation — Russian](docs/INSTALL_RU.md)
+- [Installation — English](docs/INSTALL_EN.md)
+- [Changelog](CHANGELOG.md)
+- [Terms of use](TERMS.md)
+- [VForge project page](https://vforge.pythonanywhere.com/pack/35)
+- [Telegram](https://t.me/korobkageri)
+- [YouTube](https://youtube.com/@missgeraa)
 
-> ⚠️ Works **only in 5v5 Brawl**. Won't run in other games (but the code can be ported manually).
+## License
 
-### Quick Start
-
-1. Download: **[vforge.pythonanywhere.com/pack/35](https://vforge.pythonanywhere.com/pack/35)**
-2. Copy it to:
-   ```
-   /storage/emulated/0/Android/data/com.sandboxol.blockymods/files/Download/SandboxOL/BlockManv2/map_temp/g20368480/
-   ```
-3. Replace the existing `g20368480.zip` (Overwrite / Replace). **MT Manager** recommended.
-4. Open **5v5 Brawl** — a **CERIUM** button appears in the corner.
-
-Full guide: [`docs/INSTALL_EN.md`](docs/INSTALL_EN.md)
-
-### Installing a texture pack
-
-1. Download a pack from VForge.
-2. Extract to:
-   ```
-   .../g20368480/cerium-texture/
-   ```
-   The created folder should contain: `texturepack.zip`, `manifest.json`, optional `preview.png`
-3. Open 5v5 Brawl → **CERIUM** → **PACKS** tab → **APPLY**.
-4. Wait 3–10 seconds, exit and re-enter the game.
-
-### Installing a plugin
-
-1. Download a plugin.
-2. Extract to:
-   ```
-   .../g20368480/cerium-scripts/
-   ```
-   Must contain: `script.lua`, optional `manifest.json`.
-3. Menu → **PLUGINS** tab → **RUN**.
-
-### What's new in 1.14 "Nebula"?
-
-- Cerium Markup 0.1: colored and gradient text in pack descriptions
-- Update checks directly from the CeriumCore menu
-- Improved pack description rendering
-- Simplified plugin system: run plugins manually with RUN, without the legacy ON/OFF toggle
-
-Full list: [`CHANGELOG.md`](CHANGELOG.md)
-
-### FAQ
-
-**Can I get banned?**
-Blockman GO doesn't check client textures. The core is undetectable. Risk only if the pack contains cheats/admin panels. Don't show mods to moderators.
-
-**Textures don't work?**
-Check: correct path, file name `g20368480.zip` (no `(1)`, `qwe`, etc.), `texturepack.zip` inside the folder, and that you entered **5v5 Brawl**.
-
-**Does it work on iOS?**
-No. No access to the game folder. Android and emulators only (BlueStacks, LDPlayer, NoxPlayer).
-
-**Any viruses?**
-Packs from VForge — no, they're reviewed. But any Lua code can potentially be a stealer. Download only from VForge.
-
-More: [`docs/`](docs/) or email `luniaryfoundstudio@gmail.com`.
-
-### Support
-
-⭐ Star the repo · 🔗 Share with friends · 🐞 Report bugs · 💬 Support authors on VForge
-
----
-
-## 📜 License / Лицензия
-
-Custom terms. See [`TERMS.md`](TERMS.md) / [`TERMS.md`](TERMS.md).
+CeriumCore is distributed under custom terms. Read [TERMS.md](TERMS.md) before using or redistributing the project.
 
 - Original author: **MissGera**
-- Created with: **DeepSeek**, **Claude**, **Chat GPT**
-- VForge: https://vforge.pythonanywhere.com
+- Development assisted by **DeepSeek**, **Claude** and **ChatGPT**
+- VForge: [vforge.pythonanywhere.com](https://vforge.pythonanywhere.com)
